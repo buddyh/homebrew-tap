@@ -4,8 +4,8 @@
 class Procwho < Formula
   desc "See which work owns each macOS process"
   homepage "https://github.com/buddyh/procwho"
-  url "https://github.com/buddyh/procwho/releases/download/v0.1.0/procwho-0.1.0-macos-universal.tar.gz"
-  sha256 "6406a6f3b583e2f673141fa5111e3d10fbf88ec92f2def6419c66ea6e8d1128f"
+  url "https://github.com/buddyh/procwho/releases/download/v0.2.0/procwho-0.2.0-macos-universal.tar.gz"
+  sha256 "370131c53ed54c0991e32221a243cf71c68ebd77df22d2f3552a22f37f0d5468"
   license "MIT"
 
   depends_on macos: :ventura
